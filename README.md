@@ -1,2 +1,7 @@
-# qGAN-DrugDiscovery-NISQ
-Source code for 'The Quantum-AI Convergence: Revolutionizing Drug Discovery with Generative QML
+Title of your paper: The Quantum-AI Convergence: Revolutionizing Drug Discovery with Generative QML
+
+Abstract: This paper explores the integration of Quantum Machine Learning (QML) and Generative Artificial Intelligence to accelerate \textit{de novo} drug design. Traditional computational methods face exponential scaling challenges when mapping chemical spaces, which are estimated to contain over $10^{60}$ possible drug-like molecules. By leveraging parameterized quantum circuits (PQCs) within quantum generative adversarial networks (qGANs), this framework demonstrates the theoretical potential to reduce molecular screening times by up to 75\% compared to classical high-throughput screening. To validate these theoretical advantages under realistic hardware constraints, we conduct hybrid quantum-classical simulations utilizing a custom noise model derived from the IBM Guadalupe processor. Our empirical results indicate that quantum-assisted generative models, operating on Noisy Intermediate-Scale Quantum (NISQ) architectures (50 to 100 qubits), can improve binding affinity prediction accuracy and distributional alignment by 15-20\% over classical MolGAN baselines. Finally, we analyze the algorithmic foundations, current hardware scalability bottlenecks, and the projected milestones necessary for achieving definitive quantum advantage in pharmaceutical development.
+
+Requirements: Libraries needed to run the code (Qiskit, PyTorch, RDKit).
+
+Instructions: Run by opening it in Google Colab.
